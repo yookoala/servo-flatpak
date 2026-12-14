@@ -26,8 +26,8 @@ modules:
       - install -Dm0644 "resources/servo.svg" "${FLATPAK_DEST}/share/icons/scalable/apps/servo.svg"
     sources:
       - type: archive
-        url: https://github.com/servo/servo/releases/download/v0.8.0/servo-x86_64-linux-gnu.tar.gz
-        sha256: 02a78892746e69bc39d471da2bb012fd8ce228e464cda5a017334d0e88c61de1
+        url: https://github.com/servo/servo/releases/download/v0.9.0/servo-x86_64-linux-gnu.tar.gz
+        sha256: c4426acafa27794883e852bda70a68abf04e26dbe1ffe8d8099571bba3bac9ab
       - type: file
         path: org.servo.Servo.metainfo.xml
       - type: file
